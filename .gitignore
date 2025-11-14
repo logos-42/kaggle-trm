@@ -1,0 +1,11 @@
+/target
+Cargo.lock
+*.pt
+*.pth
+checkpoints/
+data/
+*.log
+.DS_Store
+.idea/
+.vscode/
+
